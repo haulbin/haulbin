@@ -1,0 +1,6 @@
+{
+  "name": "Haulbin",
+  "description": "Independent Texas dumpster rental directory guide helping homeowners, contractors, and businesses compare local providers, container sizes, and rental terms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
